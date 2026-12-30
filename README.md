@@ -139,6 +139,15 @@ const Usman = {
 
 ---
 
+## Quick start
+
+Want to use this profile as a starting point? Clone it:
+
+```bash
+git clone https://github.com/Usmancoder12/Usmancoder12.git
+```
+
+
 <div align="center">
 
 ### 💡 *"First, solve the problem. Then, write the code."* — John Johnson
